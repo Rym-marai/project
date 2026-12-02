@@ -1,0 +1,10 @@
+attack_cat,attacks_in_test,missed,missed_%,share_of_all_missed_%,rows_with_twin_%
+Fuzzers,6288,1895,30.1,87.1,10.5
+Exploits,8231,143,1.7,6.6,7.2
+Analysis,609,101,16.6,4.6,78.0
+DoS,1650,18,1.1,0.8,34.2
+Shellcode,437,9,2.1,0.4,0.7
+Reconnaissance,2997,6,0.2,0.3,15.7
+Generic,2280,4,0.2,0.2,4.1
+Backdoor,564,0,0.0,0.0,81.4
+Worms,51,0,0.0,0.0,7.8

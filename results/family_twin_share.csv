@@ -1,0 +1,11 @@
+attack_cat,conflict
+Analysis,0.7785
+Backdoor,0.8138
+DoS,0.3411
+Exploits,0.0723
+Fuzzers,0.1055
+Generic,0.0416
+Normal,0.0048
+Reconnaissance,0.1573
+Shellcode,0.0069
+Worms,0.0702

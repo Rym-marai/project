@@ -1,0 +1,11 @@
+attack_cat,train_rows,test_rows,train_%,test_%
+Normal,60004,25718,52.67,52.67
+Exploits,19203,8231,16.86,16.86
+Fuzzers,14672,6288,12.88,12.88
+Reconnaissance,6994,2997,6.14,6.14
+Generic,5319,2280,4.67,4.67
+DoS,3850,1650,3.38,3.38
+Analysis,1423,609,1.25,1.25
+Backdoor,1316,564,1.16,1.16
+Shellcode,1019,437,0.89,0.9
+Worms,120,51,0.11,0.1

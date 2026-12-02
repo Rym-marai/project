@@ -1,0 +1,17 @@
+{
+  "Logistic Regression": {
+    "C": 1000
+  },
+  "SVM": {
+    "C": 10,
+    "gamma": "scale"
+  },
+  "Random Forest": {
+    "max_depth": null,
+    "n_estimators": 200
+  },
+  "XGBoost": {
+    "learning_rate": 0.05,
+    "max_depth": 8
+  }
+}

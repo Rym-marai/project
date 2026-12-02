@@ -1,0 +1,43 @@
+,dtype,distinct,kind,min,median,max,skew,share_zero
+dur,float64,109945,continuous or count,0.0,0.328957,59.999989,9.0,0.0
+proto,str,133,text category,,,,,
+service,str,13,text category,,,,,
+state,str,11,text category,,,,,
+spkts,int64,646,continuous or count,1.0,10.0,10646.0,34.6,0.0
+dpkts,int64,627,continuous or count,0.0,8.0,11018.0,33.9,0.19
+sbytes,int64,9382,continuous or count,24.0,922.0,14355774.0,38.5,0.0
+dbytes,int64,8653,continuous or count,0.0,354.0,14657531.0,36.1,0.19
+rate,float64,115763,continuous or count,0.0,81.854046,1000000.003,5.3,0.0
+sttl,int64,13,discrete code,0.0,62.0,255.0,-0.0,0.01
+dttl,int64,9,discrete code,0.0,29.0,254.0,0.1,0.2
+sload,float64,121356,continuous or count,0.0,68730.625,5988000256.0,9.4,0.0
+dload,float64,116380,continuous or count,0.0,6931.899414,22422730.0,3.6,0.19
+sloss,int64,490,continuous or count,0.0,2.0,5319.0,38.0,0.28
+dloss,int64,476,continuous or count,0.0,1.0,5507.0,37.7,0.3
+sinpkt,float64,114318,continuous or count,0.0,21.530215,84371.496,14.3,0.0
+dinpkt,float64,110270,continuous or count,0.0,13.610633,57739.24,28.9,0.19
+sjit,float64,117101,continuous or count,0.0,1248.91725,1483830.917,19.1,0.26
+djit,float64,114861,continuous or count,0.0,62.402164,463199.2401,36.3,0.28
+swin,int64,22,continuous or count,0.0,255.0,255.0,-1.0,0.28
+stcpb,int64,114473,continuous or count,0.0,1264114681.0,4294958913.0,0.4,0.29
+dtcpb,int64,114187,continuous or count,0.0,1250111298.0,4294881924.0,0.4,0.29
+dwin,int64,19,continuous or count,0.0,255.0,255.0,-0.9,0.29
+tcprtt,float64,63878,continuous or count,0.0,0.000755,3.821465,6.8,0.29
+synack,float64,57366,continuous or count,0.0,0.000601,3.226788,11.3,0.29
+ackdat,float64,53248,continuous or count,0.0,0.000153,2.928778,7.4,0.29
+smean,int64,1377,continuous or count,24.0,81.0,1504.0,2.9,0.0
+dmean,int64,1362,continuous or count,0.0,70.0,1500.0,2.2,0.19
+trans_depth,int64,14,discrete code,0.0,0.0,172.0,143.0,0.85
+response_body_len,int64,2819,continuous or count,0.0,0.0,6558056.0,62.7,0.9
+ct_srv_src,int64,57,continuous or count,1.0,3.0,63.0,3.3,0.0
+ct_state_ttl,int64,7,discrete code,0.0,1.0,6.0,2.0,0.35
+ct_dst_ltm,int64,52,continuous or count,1.0,2.0,59.0,4.5,0.0
+ct_src_dport_ltm,int64,52,continuous or count,1.0,1.0,59.0,6.3,0.0
+ct_dst_sport_ltm,int64,35,continuous or count,1.0,1.0,46.0,6.7,0.0
+ct_dst_src_ltm,int64,58,continuous or count,1.0,2.0,65.0,4.2,0.0
+is_ftp_login,int64,4,discrete code,0.0,0.0,4.0,8.8,0.99
+ct_ftp_cmd,int64,4,discrete code,0.0,0.0,4.0,8.8,0.99
+ct_flw_http_mthd,int64,11,discrete code,0.0,0.0,30.0,14.6,0.85
+ct_src_ltm,int64,52,continuous or count,1.0,2.0,60.0,3.6,0.0
+ct_srv_dst,int64,57,continuous or count,1.0,3.0,62.0,3.4,0.0
+is_sm_ips_ports,int64,2,binary flag,0.0,0.0,1.0,15.7,1.0

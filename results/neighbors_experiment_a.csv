@@ -1,0 +1,10 @@
+family,rows_used,share_of_neighbours_that_are_normal
+Fuzzers,1000,0.36
+Analysis,609,0.1451559934318555
+Shellcode,437,0.1148741418764302
+DoS,1000,0.0638
+Reconnaissance,1000,0.0606
+Exploits,1000,0.0458
+Backdoor,564,0.024822695035460994
+Generic,1000,0.0176
+Worms,51,0.01568627450980392

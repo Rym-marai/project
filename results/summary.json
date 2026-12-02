@@ -1,0 +1,35 @@
+{
+  "rows": 162745,
+  "input_features": 42,
+  "features_after_preprocessing": 60,
+  "attack_share": 0.47327414052659067,
+  "train_rows": 113920,
+  "test_rows": 48825,
+  "families": {
+    "Normal": 85722,
+    "Exploits": 27434,
+    "Fuzzers": 20960,
+    "Reconnaissance": 9991,
+    "Generic": 7599,
+    "DoS": 5500,
+    "Analysis": 2032,
+    "Backdoor": 1880,
+    "Shellcode": 1456,
+    "Worms": 171
+  },
+  "best_model_f1": "XGBoost",
+  "best_f1": 0.9182276815091028,
+  "hidden_runs": [
+    "Exploits",
+    "DoS",
+    "Reconnaissance",
+    "Fuzzers",
+    "Generic",
+    "Analysis",
+    "Backdoor",
+    "Analysis+Backdoor"
+  ],
+  "log_transformed_columns": 31,
+  "seed": 42,
+  "scikit_learn": "1.9.0"
+}

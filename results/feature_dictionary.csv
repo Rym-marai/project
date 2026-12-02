@@ -1,0 +1,43 @@
+feature,group,label,description,kind,distinct
+dur,Basic,Duration,"Total duration of the connection, in seconds",continuous or count,109945
+proto,Basic,Protocol,"Transaction protocol (tcp, udp, icmp, ...)",text category,133
+service,Basic,Service,"Application service (http, ftp, dns, ...); '-' means none recognised",text category,13
+state,Basic,State,"State of the connection and its dependent protocol (FIN, CON, INT, ...)",text category,11
+spkts,Volume,Source packets,Packets sent from source to destination,continuous or count,646
+dpkts,Volume,Destination packets,Packets sent from destination to source,continuous or count,627
+sbytes,Volume,Source bytes,Bytes sent from source to destination,continuous or count,9382
+dbytes,Volume,Destination bytes,Bytes sent from destination to source,continuous or count,8653
+rate,Volume,Packet rate,Packets per second,continuous or count,115763
+sttl,Behaviour,Source TTL,Time-to-live of the packets sent by the source,discrete code,13
+dttl,Behaviour,Destination TTL,Time-to-live of the packets sent by the destination,discrete code,9
+sload,Volume,Source load,Source bits per second,continuous or count,121356
+dload,Volume,Destination load,Destination bits per second,continuous or count,116380
+sloss,Behaviour,Source packets lost,Source packets retransmitted or dropped,continuous or count,490
+dloss,Behaviour,Destination packets lost,Destination packets retransmitted or dropped,continuous or count,476
+sinpkt,Behaviour,Source inter-packet time,"Mean time between source packets, in ms",continuous or count,114318
+dinpkt,Behaviour,Destination inter-packet time,"Mean time between destination packets, in ms",continuous or count,110270
+sjit,Behaviour,Source jitter,"Variation of the arrival time of source packets, in ms",continuous or count,117101
+djit,Behaviour,Destination jitter,"Variation of the arrival time of destination packets, in ms",continuous or count,114861
+swin,TCP,Source TCP window,Source TCP window advertisement,continuous or count,22
+stcpb,TCP,Source TCP sequence number,Source TCP base sequence number,continuous or count,114473
+dtcpb,TCP,Destination TCP sequence number,Destination TCP base sequence number,continuous or count,114187
+dwin,TCP,Destination TCP window,Destination TCP window advertisement,continuous or count,19
+tcprtt,TCP,TCP round-trip time,Round-trip time of the TCP handshake (synack + ackdat),continuous or count,63878
+synack,TCP,SYN to SYN-ACK time,Time between the SYN and the SYN-ACK packets,continuous or count,57366
+ackdat,TCP,SYN-ACK to ACK time,Time between the SYN-ACK and the ACK packets,continuous or count,53248
+smean,Volume,Mean source packet size,Mean size of the packets sent by the source,continuous or count,1377
+dmean,Volume,Mean destination packet size,Mean size of the packets sent by the destination,continuous or count,1362
+trans_depth,HTTP/FTP,HTTP transaction depth,Depth of the connection in an HTTP request/response transaction,discrete code,14
+response_body_len,HTTP/FTP,HTTP response size,Size of the content transferred by the HTTP server,continuous or count,2819
+ct_srv_src,Counters (last 100),Same service and source,Connections with the same service and source address,continuous or count,57
+ct_state_ttl,Counters (last 100),State and TTL range,Connections with the same state and the same range of TTL values,discrete code,7
+ct_dst_ltm,Counters (last 100),Same destination,Connections with the same destination address,continuous or count,52
+ct_src_dport_ltm,Counters (last 100),Same source and destination port,Connections with the same source address and destination port,continuous or count,52
+ct_dst_sport_ltm,Counters (last 100),Same destination and source port,Connections with the same destination address and source port,continuous or count,35
+ct_dst_src_ltm,Counters (last 100),Same source and destination address,Connections with the same source and destination addresses,continuous or count,58
+is_ftp_login,HTTP/FTP,FTP login,FTP session accessed with a user name and password,discrete code,4
+ct_ftp_cmd,HTTP/FTP,FTP commands,Number of flows that have a command in an FTP session,discrete code,4
+ct_flw_http_mthd,HTTP/FTP,HTTP methods,Number of flows that use methods such as GET and POST,discrete code,11
+ct_src_ltm,Counters (last 100),Same source,Connections with the same source address,continuous or count,52
+ct_srv_dst,Counters (last 100),Same service and destination,Connections with the same service and destination address,continuous or count,57
+is_sm_ips_ports,Flag,Same address and port,1 if source and destination address and port are equal,binary flag,2

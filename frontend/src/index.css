@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  color: #151A24;
+  background: var(--page-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+
+  --ink: #171916;
+  --ink-card: #1D2026;
+  --paper: #ECE6D4;
+  --paper-bg: #F3EFE3;
+  --page-bg: #F3EFE3;
+  --sidebar-w: 248px;
+  --sidebar-bg: #151B28;
+  --sidebar-text: #E8ECF3;
+  --sidebar-inactive: #A9B3C4;
+  --sidebar-hover: rgba(255,255,255,.06);
+  --sidebar-active: rgba(255,255,255,.10);
+  --nav-overview: #5B8CFF;
+  --nav-overview-tint: rgba(91,140,255,.14);
+  --nav-dataset: #9AA7BC;
+  --nav-dataset-tint: rgba(154,167,188,.14);
+  --nav-trials: #34C98A;
+  --nav-trials-tint: rgba(52,201,138,.14);
+  --nav-unknown: #FF5A5F;
+  --nav-unknown-tint: rgba(255,90,95,.14);
+  --nav-interrogation: #2CC4D0;
+  --nav-interrogation-tint: rgba(44,196,208,.14);
+  --card: #FFFFFF;
+  --border: #D5CFBD;
+  --text: #151A24;
+  --muted: #4A5263;
+  --faint: #5B6477;
+  --ink-muted: #B4BBC9;
+  --line: #D5CFBD;
+  --lime: #F2B705;
+  --red: #E03A3E;
+  --blue: #2F6FED;
+  --chart-grid: #D5CFBD;
+  --chart-grid-dark: #343A46;
+  --chart-axis: #5B6477;
+  --chart-neutral-dark: #383D37;
+  --chart-neutral-mid: #62685F;
+  --chart-neutral-light: #858B80;
+  --chart-known: #B7B8AD;
+  --chart-normal: #46536A;
+  --model-logistic: #F2B705;
+  --model-svm: #2F6FED;
+  --model-random-forest: #1E9E63;
+  --model-xgboost: #F47A20;
+  --model-logistic-dark: #FFC933;
+  --model-svm-dark: #5B8CFF;
+  --model-random-forest-dark: #34C98A;
+  --model-xgboost-dark: #FF9142;
+  --red-dark: #FF5A5F;
+  --chart-normal-dark: #9AA7BC;
+  --heat-low: #E03A3E;
+  --heat-middle: #F5B700;
+  --heat-high: #1E9E63;
+  --focus-ring: #2F6FED;
+  --accent-slate: #46536A;
+  --accent-teal: #0E9AA7;
+  --accent-orange: #F47A20;
+  --field-border: #7B8497;
+  --field-radius: 8px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 40px;
+  --radius-sm: 12px;
+  --radius-md: 12px;
+  --radius-lg: 12px;
+  --radius-pill: 999px;
+  --font-xs: 13px;
+  --font-caption: 13px;
+  --font-md: 16px;
+  --font-section: 22px;
+  --font-display: 40px;
+  --mono: 'DM Mono', 'Consolas', monospace;
+  --heading: 'DM Sans', 'Segoe UI', sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html,
+body {
+  height: 100%;
+  min-width: 360px;
+  min-height: 100vh;
+  margin: 0;
+  font-size: var(--font-md);
+  background: var(--page-bg);
+  font-variant-numeric: tabular-nums;
+}
+
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+::selection { color: var(--ink); background: var(--lime); }
+
+#root { height: 100%; min-height: 100vh; }
+
+.main-area-dark {
+  --page-bg: #14161A;
+  --page-dark: #14161A;
+  --ink-card: #1D2026;
+  --card: #1D2026;
+  --border: #343A46;
+  --text: #ECE6D4;
+  --muted: #B4BBC9;
+  --faint: #B4BBC9;
+  --chart-grid: #343A46;
+  --chart-grid-dark: #343A46;
+  --chart-axis: #B4BBC9;
+  background: var(--page-bg);
+}
+
+.spin { animation: spin 1s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }

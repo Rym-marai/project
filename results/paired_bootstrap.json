@@ -1,0 +1,7 @@
+{
+  "model_a": "XGBoost",
+  "model_b": "Random Forest",
+  "mean_f1_difference": 0.00040841516707871173,
+  "ci_low": -0.0012308115532308121,
+  "ci_high": 0.0021381305620510474
+}

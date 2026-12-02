@@ -1,0 +1,25 @@
+# Python environments
+.venv/
+.venv*/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Node dependencies
+frontend/node_modules/
+frontend/dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Generated files
+*.log
+.ipynb_checkpoints/
+
+# Operating system
+.DS_Store
+Thumbs.db
