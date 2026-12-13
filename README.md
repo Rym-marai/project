@@ -49,25 +49,19 @@ More detailed results, including the individual family experiments, tables and f
 
 ```text
 .
+├── api/                # Backend API
+├── data/               # Dataset-related files
+├── frontend/           # Dashboard frontend
+├── models/             # Trained machine learning models
+├── results/            # Experiment results, tables and figures
+├── .gitignore
 ├── README.md
+├── code.ipynb          # Main notebook and ML pipeline
+├── dataset.csv         # Dataset used in the experiments
 ├── requirements.txt
-├── data/
-│   ├── README.md
-│   └── processed/
-├── notebooks/
-│   └── Zero_Day_Detection_UNSW_NB15.ipynb
-├── results/
-├── models/
-├── dashboard/
-│   ├── frontend/
-│   └── backend/
-├── report/
-│   └── ML_project.pdf
-├── slides/
-└── LICENSE
+└── start.ps1           # Startup script for Windows
 ```
 
-*Note: Update the folder structure if it differs from the actual repository.*
 
 ## Running the project
 
@@ -111,13 +105,6 @@ notebooks/Zero_Day_Detection_UNSW_NB15.ipynb
 
 Run all cells in order, from the beginning to the end.
 
-A few things to keep in mind:
-
-- The random seed is set to 42.
-- The notebook generates the processed data, trained models, predictions, tables and figures.
-- SVM tuning and training take longer than the other models (approximately 134 seconds for tuning and 69 seconds for fitting in Experiment A).
-- Changing the dataset row order will change the train/test split and may affect the results.
-- `QUICK_TEST = True` can be used to test the pipeline on smaller samples, but those results should not be used for the final evaluation.
 
 ### 4. Run the dashboard
 
@@ -145,31 +132,8 @@ The dashboard includes five sections:
 
 The last section uses the models trained in Experiment A, where all attack families were available during training.
 
-## Report and presentation
-
-- **Full report:** `report/ML_project.pdf`
-- **Presentation slides:** `slides/`
-
-## Limitations and future work
-
-There are a few limitations to consider when interpreting the results:
-
-- UNSW-NB15 contains laboratory network traffic collected in 2015, so it may not represent current network environments.
-- Hiding an attack family is a way to simulate an unseen attack, but it is not the same as testing against a genuinely new attack.
-- The experiments rely on one dataset, one train/test split and one random seed.
-- Anomaly detection trained only on normal traffic was not included in this study.
-
-A possible next step would be to compare the supervised models with an anomaly detection approach trained exclusively on normal connections.
 
 ## References
 
-Moustafa, N. and Slay, J. (2015). *UNSW-NB15: A comprehensive data set for network intrusion detection systems.* Military Communications and Information Systems Conference (MilCIS), IEEE.
+Moustafa, N. and Slay, J. (2015). *UNSW-NB15: A comprehensive data set for network intrusion detection systems.
 
-Dataset and documentation:  
-https://research.unsw.edu.au/projects/unsw-nb15-dataset
-
-## Licence
-
-The project code is released under the MIT Licence (see `LICENSE`).
-
-The UNSW-NB15 dataset is subject to its own terms of use and is not covered by this licence.
