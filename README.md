@@ -1,6 +1,6 @@
 # Detecting Unseen Network Attacks with Machine Learning
 
-Course project for **Supervised Machine Learning**  
+Course project for **Machine Learning**  
 Manouba School of Engineering – University of Manouba  
 Academic year 2026–2027
 
