@@ -135,5 +135,5 @@ The last section uses the models trained in Experiment A, where all attack famil
 
 ## References
 
-Moustafa, N. and Slay, J. (2015). *UNSW-NB15: A comprehensive data set for network intrusion detection systems.
+Moustafa, N. and Slay, J. (2015). UNSW-NB15: A comprehensive data set for network intrusion detection systems.
 
