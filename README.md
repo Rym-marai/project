@@ -2,8 +2,6 @@
 
 Course project for Supervised Machine Learning, Manouba School of Engineering, University of Manouba, 2026-2027.
 
-Authors: Amal Herch, Olfa Trabelsi, Rym Marai.
-
 ## What this project does
 
 Intrusion detectors built with machine learning usually score very well on benchmark data, but they are tested on attack types that were also in their training set. We measure how much detection is lost when an attack family is new.
